@@ -750,6 +750,11 @@ footer.sticky-bottom {
       margin-bottom: 1rem;
 
       .preview {
+        display: block;
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+        background-color: white;
       }
 
       .abbr {

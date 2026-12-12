@@ -121,12 +121,15 @@ Assuming you have [Ruby](https://www.ruby-lang.org/en/downloads/) and [Bundler](
 
 ```bash
 $ bundle install
-# assuming pip is your Python package manager
-$ pip install jupyter
+$ python3 -m venv .venv
+$ source .venv/bin/activate
+$ python -m pip install nbconvert
 $ bundle exec jekyll serve
 ```
 
-To see the template running, open your browser and go to `http://localhost:4000`. You should see a copy of the theme's [demo website](https://alshedivat.github.io/al-folio/). Now, feel free to customize the theme however you like. After you are done, remember to **commit** your final changes.
+Run these commands from the `web-resume` directory. Activate the environment with `source .venv/bin/activate` in each new terminal before running Jekyll. The `jekyll-jupyter-notebook` plugin requires the `jupyter nbconvert` command to convert `assets/jupyter/blog.ipynb`; Bundler installs Ruby dependencies only.
+
+With this repository's configured `baseurl`, open `http://localhost:4000/~nqduc/` to preview the site. Stop another local server on port 4000 before starting Jekyll, or use `bundle exec jekyll serve --port 4001` and open `http://localhost:4001/~nqduc/`.
 
 ## Deployment
 

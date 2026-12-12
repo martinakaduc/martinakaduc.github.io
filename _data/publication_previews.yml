@@ -1,0 +1,328 @@
+# Representative visuals extracted from the original papers.
+# Pages are 1-based PDF pages; crops are [left, top, right, bottom] in PDF points.
+# Regenerate with bin/generate_publication_previews.py.
+nguyen_becaked_2022:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2022 - BeCaked An Explainable Artificial Intelligence Model
+    for COVID-19 Forecasting.pdf
+  page: 2
+  figure: Figure 1
+  crop:
+    - 70
+    - 48
+    - 557
+    - 490
+  alt: Comparison of black-box COVID-19 forecasts with explainable SIRD forecasts that help experts make decisions.
+nguyen_social_2022:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2022 - Social Bot Detector using Graph Neural Networks.pdf
+  page: 2
+  figure: Figure 1
+  crop:
+    - 70
+    - 56
+    - 301
+    - 202
+  alt: SOBOG combines user properties, tweet semantics, and tweet relations to detect bots at account and tweet
+    levels.
+nguyen_towards_2022:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2022 - Towards De Novo Drug Design for the Coronavirus A Drug-Target
+    Interaction Prediction Approach using Atom-enhanced Graph Neural Network with Multi-hop Gating Mechanism.pdf
+  page: 5
+  figure: Figure 4
+  crop:
+    - 48
+    - 300
+    - 301
+    - 420
+  alt: Multi-hop gating captures interactions between distant protein atoms around a drug compound.
+nguyen_becaked_2022-1:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2022 - BeCaked+ An Explainable AI Model to Forecast Delta-Spreading
+    Covid-19 Situations for Ho Chi Minh City.pdf
+  page: 4
+  figure: Figure 2
+  crop:
+    - 41
+    - 51
+    - 384
+    - 283
+  alt: BeCaked+ encodes COVID-19 observations into epidemic parameters and decodes them into future case predictions.
+nguyen_automatic_2020:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2020 - Automatic Container Code Recognition Using MultiDeep
+    Pipeline.pdf
+  page: 11
+  figure: Figure 9
+  crop:
+    - 82
+    - 253
+    - 371
+    - 412
+  alt: MultiDeep turns a container photograph into a recognized container code through successive image and
+    text processing stages.
+nguyen_realtime_2021:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2021 - Realtime Bushfire Detection with Spatial-based Complex
+    Event Processing.pdf
+  page: 6
+  figure: Figure 7
+  crop:
+    - 307
+    - 370
+    - 544
+    - 449
+  alt: Satellite images show the progression of the Camp Fire and the hotspots detected by the proposed model.
+nguyen_design_2020:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2020 - Design, implementation and evaluation for a high precision
+    prosthetic hand using MyoBand and Random Forest algorithm.pdf
+  page: 6
+  figure: Figure 8
+  crop:
+    - 192
+    - 508
+    - 568
+    - 665
+  alt: A user operates the MyoBand-controlled hand prototype, with blue LEDs indicating the recognized gesture.
+nguyen_10x_2023:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2023 - 10X Faster Subgraph Matching Dual Matching Networks
+    with Interleaved Diffusion Attention.pdf
+  page: 3
+  figure: Figure 1
+  crop:
+    - 47
+    - 48
+    - 564
+    - 244
+  alt: The xDualSM framework encodes a query pattern and target graph, applies dual matching, and predicts
+    a subgraph match.
+truong_thomas_2023:
+  source_pdf: assets/pdf/papers/Truong et al. - 2023 - Thomas Learning to Explore Human Preference via Probabilistic
+    Reward Model.pdf
+  page: 3
+  figure: Figure 2
+  crop:
+    - 306
+    - 385
+    - 543
+    - 508
+  alt: Ground-truth and learned reward surfaces illustrate how Thomas explores human preferences.
+la_low-rank_2023:
+  source_pdf: assets/pdf/papers/La et al. - 2023 - Low-Rank Adaptation Approach for Vietnamese-Bahnaric Lexical
+    Mapping from Non-Parallel Corpora.pdf
+  page: 2
+  figure: Figure 1
+  crop:
+    - 192
+    - 70
+    - 568
+    - 160
+  alt: Successive alignment stages map words between two language embedding spaces.
+dat_voice_2023:
+  source_pdf: assets/pdf/papers/Dat et al. - 2023 - Voice conversion for natural-Sounding speech generation
+    on low-Resource languages A case study of bahnaric.pdf
+  page: 4
+  figure: Figure 4
+  crop:
+    - 193
+    - 72
+    - 567
+    - 360
+  alt: The Bahnaric speech system combines Grad-TTS speech synthesis with reference-guided StarGANv2 voice
+    conversion.
+vo_revitalizing_2024:
+  source_pdf: assets/pdf/papers/Vo et al. - 2024 - Revitalizing Bahnaric Language through Neural Machine Translation
+    Challenges, Strategies, and Promising Outcomes.pdf
+  page: 5
+  figure: Figure 1
+  crop:
+    - 112
+    - 46
+    - 500
+    - 175
+  alt: Vietnamese-to-Bahnar translation segments text into anchors and chunks, translates each part, and joins
+    the results.
+nguyen_supervised_2024:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2024 - Supervised learning models for social bot detection
+    Literature review and benchmark.pdf
+  page: 8
+  figure: Figure 7
+  crop:
+    - 78
+    - 53
+    - 517
+    - 450
+  alt: The social bot benchmarking framework connects data retrieval, feature computation, classification,
+    and evaluation.
+nguyen_novel_2023:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2023 - A Novel Approach for Non-Query Fake News Detection Using
+    K-SOM and Graph Neural Networks.pdf
+  page: 2
+  figure: Figure 1
+  crop:
+    - 314
+    - 391
+    - 554
+    - 556
+  alt: FANSOG builds a graph from text features and a self-organizing map, then uses a graph neural network
+    to detect fake news.
+truong_hybrid_2024:
+  source_pdf: assets/pdf/papers/Truong et al. - 2024 - Hybrid Transformer and Holt-Winter’s Method for Time
+    Series Forecasting.pdf
+  page: 6
+  figure: Figure 2
+  crop:
+    - 188
+    - 265
+    - 424
+    - 587
+  alt: ESTransformer combines exponential smoothing and seasonal normalization with a Transformer encoder and
+    decoder.
+truong_crossing_2024:
+  source_pdf: assets/pdf/papers/Truong et al. - 2024 - Crossing Linguistic Horizons Finetuning and Comprehensive
+    Evaluation of Vietnamese Large Language Models.pdf
+  page: 6
+  figure: Figure 1
+  crop:
+    - 72
+    - 161
+    - 289
+    - 305
+  alt: Radar chart compares Vietnamese language models across general tasks, safety, bias, robustness, fairness,
+    and reasoning.
+nguyen_explainable_2024:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2024 - Explainable Neural Subgraph Matching With Learnable
+    Multi-Hop Attention.pdf
+  page: 7
+  figure: Figure 2
+  crop:
+    - 34
+    - 66
+    - 541
+    - 258
+  alt: The xNeuSM framework uses learnable multi-hop attention to match graph patterns and explain node correspondences.
+truong_neural_2025:
+  source_pdf: assets/pdf/papers/Truong et al. - 2025 - Neural Nonmyopic Bayesian Optimization in Dynamic Cost
+    Settings.pdf
+  page: 7
+  figure: Figure 4
+  crop:
+    - 108
+    - 70
+    - 504
+    - 243
+  alt: Optimization trajectories on multimodal landscapes compare LookaHES with other Bayesian optimization
+    methods.
+nguyen_riding_2025:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2025 - Riding on the Back of a Whale A Hackathon Framework
+    for Introducing High School Students to Large Language Models.pdf
+  page: 5
+  figure: Table 1
+  crop:
+    - 52
+    - 71
+    - 400
+    - 170
+  alt: Teaching materials are compared on adaptability, localization, examples, clarity, and suitability for
+    high school students.
+  note: The paper has no figures; this table represents its main educational contribution.
+lu_unlocking_2023:
+  source_pdf: assets/pdf/papers/Lu et al. - 2023 - Unlocking the Potential an evaluation of Text-to-Speech
+    Models for the Bahnar Language.pdf
+  page: 2
+  figure: Unnumbered speech-synthesis diagram
+  crop:
+    - 302
+    - 233
+    - 552
+    - 321
+  alt: Bahnar text passes through phoneme analysis, Grad-TTS, and HiFi-GAN to produce speech, trained against
+    an original waveform.
+thanh_banava_2023:
+  source_pdf: assets/pdf/papers/Thanh et al. - 2023 - BaNaVA A cross-platform AI mobile application for preserving
+    the Bahnaric languages.pdf
+  page: 5
+  figure: Figure 9
+  crop:
+    - 94
+    - 467
+    - 255
+    - 639
+  alt: Side-by-side screenshots show the BaNaVA language-preservation application on iOS and Android.
+patel_sound_2025:
+  source_pdf: assets/pdf/papers/Patel et al. - 2025 - The Sound of Syntax Finetuning and Comprehensive Evaluation
+    of Language Models for Speech Pathology.pdf
+  page: 6
+  figure: Figure 3
+  crop:
+    - 69
+    - 69
+    - 527
+    - 184
+  alt: Before-and-after finetuning results compare language models on speech disorder diagnosis, transcription,
+    type, and symptoms.
+pham_fa-gpnet_2026:
+  source_pdf: assets/pdf/papers/Pham et al. - 2026 - FA-GPNet When Gaussian Process Meets Auto-Encoder and
+    FBCSP A Hybrid Model for Motor Imagery Classification.pdf
+  page: 4
+  figure: Figure 1
+  crop:
+    - 87
+    - 168
+    - 339
+    - 348
+  alt: FA-GPNet processes EEG with filter banks and spatial features, compresses them with an autoencoder,
+    and classifies imagined movement using a Gaussian process.
+nguyen_bridging_2025:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2025 - Bridging LLMs and Symbolic Reasoning in Educational
+    QA Systems Insights from the XAI Challenge at IJCNN 2025.pdf
+  page: 5
+  figure: Figure 1
+  crop:
+    - 71
+    - 60
+    - 526
+    - 590
+  alt: An educational reasoning example pairs natural-language premises with formal logic, questions, supporting
+    evidence, and explanations.
+nguyen_catching_2026:
+  source_pdf: assets/pdf/papers/Nguyen et al. - 2026 - Catching the First Light of Tomorrow A Hackathon-Based
+    Framework for Introducing High School Student to AI Agents.pdf
+  page: 6
+  figure: Table 2
+  crop:
+    - 52
+    - 52
+    - 560
+    - 369
+  alt: The two-day AI Agent Hackathon agenda connects lectures, guided practice, team development, and presentations
+    to learning outcomes.
+  note: The paper has no figures; this table represents its main educational contribution.
+patel_dataset_2026:
+  source_pdf: assets/pdf/papers/Patel et al. - 2026 - A Dataset for Modeling Iterative Problem-Solving.pdf
+  page: 7
+  figure: Figure 4
+  crop:
+    - 69
+    - 69
+    - 527
+    - 192
+  alt: Ten correctness heatmaps show students passing more test cases across repeated programming attempts.
+pham_sitebert_2027:
+  source_pdf: assets/pdf/papers/Pham et al. - 2027 - SiTeBERT Pose-Based Transformer with Temporal Downsampling
+    for Isolated Sign Language Recognition.pdf
+  page: 6
+  figure: Figure 1
+  crop:
+    - 62
+    - 52
+    - 362
+    - 253
+  alt: SiTeBERT recognizes sign language from pose sequences using temporal downsampling, a Transformer encoder,
+    and mask-aware pooling.
+nguyen_language_2027:
+  source_pdf: ../../LIBKT-paper/main.pdf
+  page: 2
+  figure: Figure 1
+  crop:
+    - 63
+    - 71
+    - 549
+    - 216
+  alt: LIBKT infers a student's skills from open-ended code and predicts the next answer through interpretable
+    rubric scores.
